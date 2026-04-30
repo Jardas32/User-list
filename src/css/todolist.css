@@ -1,0 +1,189 @@
+.wrapper-list {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 16px;
+  background: #1e1f26;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.wrapper-tasks {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn-clear {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  background: #8f0202;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-clear:hover {
+  background:  #b40808;
+}
+
+.title-list {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.wrapper-progres-bar {
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wrapper-progresbar {
+  width: 100%;
+  height: 10px;
+  background: #2f3140;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progresbar {
+  height: 100%;
+  background: linear-gradient(90deg, #6c63ff, #00d4ff);
+  transition: width 0.3s ease;
+}
+
+.procent {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.wrapper-input {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.textValue {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #2a2c3b;
+  color: #fff;
+}
+
+.textValue::placeholder {
+  color: #aaa;
+}
+
+.btn-add-task {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-add-task:hover {
+  background: #5a52e0;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2a2c3b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.task:hover {
+  transform: scale(1.02);
+  background: #32344a;
+}
+
+.task.active {
+  opacity: 0.6;
+}
+
+.text-task {
+  margin-left: 10px;
+}
+
+.text-task.active {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkbox input {
+  display: none;
+}
+
+.checkmark {
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  background: #444;
+  position: relative;
+  transition: 0.2s;
+}
+
+.checkbox input:checked + .checkmark {
+  background: #6c63ff;
+}
+
+.checkmark::after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.checkbox input:checked + .checkmark::after {
+  display: block;
+}
+
+.checkbox .checkmark::after {
+  left: 6px;
+  top: 2px;
+  width: 4px;
+  height: 9px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.btn-delete {
+  background: transparent;
+  border: none;
+  color: #ff5c5c;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-delete:hover {
+  transform: scale(1.2);
+  color: #ff2e2e;
+}

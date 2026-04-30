@@ -1,0 +1,14 @@
+.wrapper-user {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+.list-user {
+  list-style: none;
+}
+
+.list-user li {
+  margin: 10px;
+  color: gray;
+}

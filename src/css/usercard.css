@@ -1,0 +1,120 @@
+.user-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.user-card.selected {
+  border: 2px solid #4f46e5;
+}
+
+.user-card.active {
+  opacity: 0.5;
+}
+
+.delete-user {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  color: rgb(88, 88, 88);
+  transition: 0.3s;
+}
+
+.delete-user:hover {
+  color: crimson;
+  transform: scale(1.1);
+}
+
+.user-card h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.user-card span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+}
+
+.icon {
+  font-size: 20px;
+  color: #6366f1;
+}
+
+.salary-icon {
+  color: green;
+}
+
+.element-online {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.wrapper-btn-online {
+  cursor: pointer;
+  background-color: rgb(255, 255, 255);
+  max-width: 60px;
+  width: 100%;
+  border-radius: 30px;
+  padding: 3px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.circle-online {
+  transition: all 0.3s;
+  transform: translateX(0);
+  display: inline-block;
+  background-color: green;
+  width: 20px;
+  height: 20px;
+  border-radius: 100%;
+}
+
+.circle-online.active {
+  background-color: red;
+  transform: translateX(33px);
+}
+
+.onlines {
+  color: green;
+  font-weight: bold;
+}
+
+.onlines.active {
+  color: red;
+}
+
+.wrapper-skills {
+  margin-top: 10px;
+}
+
+.skills-title {
+  color: gray;
+  font-size: 18px;
+}
+
+.list-skills {
+  margin-top: 10px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.list-skills li {
+  font-size: 14px;
+}
